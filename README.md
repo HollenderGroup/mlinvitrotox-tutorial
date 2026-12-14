@@ -120,7 +120,7 @@ Column names explanations:
 - **signal_direction** `gain` for agonistic effects, `loss` for antagonistic effects, and `both` for bidirectional endpoints. 
 - **endpoint_score** the fraction of active hitcalls divided by the total number of endpoints per mechanistic target (for a feature)
 - **endpoint_count** the total number of endpoints associated with a mechanistic target
-- **weighted_endpoint_score** similar to the endpoint score but the model predictions are weighted by the models balanced accuracy. A threshold of 0.6 significantly reduces FP while maintaining most of TP. For more information: [weighted_endpoint_score]([https://www.epa.gov/comptox-tools/exploring-toxcast-data](https://github.com/HollenderGroup/MLinvitroTox/blob/main/src/mlinvitrotox/evaluation/TP_FP_vs_threshold_weighted_endpt_score_complete.pdf))
+- **weighted_endpoint_score** similar to the endpoint score but the model predictions are weighted by the models balanced accuracy. A threshold of 0.6 significantly reduces FP while maintaining most of TP. For more information: [weighted_endpoint_score](https://github.com/HollenderGroup/MLinvitroTox/blob/main/src/mlinvitrotox/evaluation/TP_FP_vs_threshold_weighted_endpt_score_complete.pdf)
 
 
 ### More information
